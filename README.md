@@ -15,6 +15,17 @@ I bring 15+ years of IT experience, combining hands-on engineering with IT opera
 - **Cybersecurity and governance:** implementing an ISO 27001-aligned management system and developing security policies; deploying security awareness training and Microsoft security capabilities.
 - **Business applications:** Microsoft Dynamics 365 CRM implementation and business process integration.
 
+## Explore my portfolio
+
+| Project | Focus |
+| --- | --- |
+| [ERP migration](https://github.com/Aliben02/odoo-erp-migration) | Odoo, data migration and integration |
+| [Enterprise AI assistant](https://github.com/Aliben02/enterprise-ai-assistant) | LLM agents and enterprise data workflows |
+| [IT automation toolkit](https://github.com/Aliben02/it-automation-toolkit) | Python, PowerShell and operational automation |
+| [Security framework](https://github.com/Aliben02/enterprise-security-framework) | Cybersecurity and governance |
+| [Falakora showcase](https://github.com/Aliben02/falakora-showcase) | Personal IoT and Android TV engineering |
+| [IT leadership portfolio](https://github.com/Aliben02/it-leadership-portfolio) | Business transformation and service delivery |
+
 ## Technical focus
 
 | Domain | Expertise |
